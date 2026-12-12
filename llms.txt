@@ -1,0 +1,37 @@
+# Ingeniería de datos
+
+> Cómo viaja un dato desde la base de una aplicación hasta el tablero que lee la gerencia: ingesta, formatos, ETL y ELT, data warehouse, lakehouse, Spark, Kafka, orquestación, dbt, calidad y linaje, con laboratorios donde se ve cada pipeline funcionar.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/ingenieria-de-datos/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/ingenieria-de-datos/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/ingenieria-de-datos/temario.md)
+
+## Parte 1 · De dónde vienen los datos
+
+- [01. El trabajo de los datos](https://aaramirez.github.io/ingenieria-de-datos/01-el-trabajo-de-los-datos.md)
+- [02. Fuentes e ingesta](https://aaramirez.github.io/ingenieria-de-datos/02-fuentes-e-ingesta.md)
+- [03. Formatos](https://aaramirez.github.io/ingenieria-de-datos/03-formatos.md)
+
+## Parte 2 · Mover y guardar
+
+- [04. ETL y ELT](https://aaramirez.github.io/ingenieria-de-datos/04-etl-y-elt.md)
+- [05. Data warehouse](https://aaramirez.github.io/ingenieria-de-datos/05-data-warehouse.md)
+- [06. Data lake y lakehouse](https://aaramirez.github.io/ingenieria-de-datos/06-data-lake-y-lakehouse.md)
+
+## Parte 3 · Procesar a escala
+
+- [07. Procesamiento distribuido](https://aaramirez.github.io/ingenieria-de-datos/07-procesamiento-distribuido.md)
+- [08. Streaming](https://aaramirez.github.io/ingenieria-de-datos/08-streaming.md)
+
+## Parte 4 · Operar la plataforma
+
+- [09. Orquestación](https://aaramirez.github.io/ingenieria-de-datos/09-orquestacion.md)
+- [10. dbt y pruebas de datos](https://aaramirez.github.io/ingenieria-de-datos/10-transformacion-con-dbt.md)
+- [11. Retención y borrado](https://aaramirez.github.io/ingenieria-de-datos/11-retencion-archivo-y-borrado.md)
+- [12. Calidad, linaje y gobierno](https://aaramirez.github.io/ingenieria-de-datos/12-calidad-linaje-y-gobierno.md)
+- [13. Patrones de plataformas](https://aaramirez.github.io/ingenieria-de-datos/13-patrones-de-plataformas.md)
+- [14. Prompts de producción](https://aaramirez.github.io/ingenieria-de-datos/14-prompts-datos-produccion.md)
